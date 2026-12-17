@@ -1,0 +1,15 @@
+button{
+    color:rgb(59, 64, 64) ;
+    background-color: rgb(222, 253, 255);
+    width: 250px;
+    height: 60px;
+    border-radius: 40px 40px 40px 40px;
+    font-size: 0.75cm;
+    font-family:monospace;
+    border-color: darkgray;
+    
+    
+}
+body{
+    background-color: black;
+}
